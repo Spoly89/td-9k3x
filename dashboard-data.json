@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28",
+ "asOf": "2026-11-29",
  "week": {
   "label": "Winter week 4",
   "start": "2026-11-23",
@@ -7,24 +7,20 @@
   "n": 4
  },
  "quote": {
-  "text": "Experience is not what happens to a man; it is what a man does with what happens to him.",
-  "who": "Aldous Huxley",
-  "src": "Texts and Pretexts, 1932"
+  "text": "Discovery consists of seeing what everybody has seen and thinking what nobody has thought.",
+  "who": "Albert Szent-Györgyi",
+  "src": "The Scientist Speculates, ed. I. J. Good, 1962"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "asOfIsToday": true,
   "daysBehind": 0,
-  "readinessIndex": 47,
+  "readinessIndex": 50,
   "state": "Steady",
   "status": "ok",
   "series": [
-   {
-    "date": "2026-10-18",
-    "idx": 51
-   },
    {
     "date": "2026-11-02",
     "idx": 36
@@ -104,38 +100,42 @@
    {
     "date": "2026-11-28",
     "idx": 47
+   },
+   {
+    "date": "2026-11-29",
+    "idx": 50
    }
   ],
   "drivers": {
    "hr": {
-    "last": 62.0,
-    "smooth3": 68.2,
+    "last": 65.7,
+    "smooth3": 66.6,
     "baseline": 67.0,
-    "z": -0.3,
-    "min_last": 53.0,
+    "z": 0.1,
+    "min_last": 57.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 38,
-     "mean_bpm": 0.17,
+     "nights": 39,
+     "mean_bpm": 0.18,
      "decides_at": 10,
      "limit_bpm": 1.0
     }
    },
    "rr": {
-    "last": 13.4,
-    "smooth3": 13.6,
+    "last": 13.8,
+    "smooth3": 13.7,
     "baseline": 13.6,
-    "z": 0.0
+    "z": -0.1
    },
    "sleep": {
-    "last_h": 7.4,
-    "avg7": 7.3,
+    "last_h": 8.4,
+    "avg7": 7.5,
     "baseline": 7.4,
-    "z": -0.2,
-    "debt7_vs_need": 6.0,
+    "z": 0.0,
+    "debt7_vs_need": 5.1,
     "need_h": 8.0
    }
   },
@@ -143,7 +143,7 @@
    "flag": false,
    "rr_elevated": false,
    "temp_elevated": false,
-   "last_temp": 36.1
+   "last_temp": 36.3
   },
   "weights": {
    "hr": 0.4,
@@ -422,7 +422,7 @@
     "ex": [
      {
       "n": "Belt squat",
-      "s": "3 × 8–12",
+      "s": "3 × 8/8/8 ✓",
       "load": "130 lb",
       "reps": "8–12",
       "trig": "12 on all three → 140"
@@ -436,7 +436,7 @@
      },
      {
       "n": "Seated leg curl",
-      "s": "1 × 10–15",
+      "s": "1 × 15 ✓",
       "load": "70 lb",
       "reps": "10–15",
       "trig": "15 → 75",
@@ -444,14 +444,14 @@
      },
      {
       "n": "Leg extension",
-      "s": "2 × 12–15",
+      "s": "2 × 15/15 ✓",
       "load": "110 lb",
       "reps": "12–15",
       "trig": "15 on both → 115"
      },
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
+      "s": "2 × 15/15 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on all sets this week → 30"
@@ -465,14 +465,14 @@
      },
      {
       "n": "Cable curl",
-      "s": "2 × 8–12",
+      "s": "2 × 11/10 ✓",
       "load": "55 lb",
       "reps": "8–12",
       "trig": "12 on both → 60"
      },
      {
       "n": "Triceps pushdown",
-      "s": "2 × 12–15",
+      "s": "2 × 12/12 ✓",
       "load": "145 lb",
       "reps": "12–15",
       "trig": "15 on both → 155"
@@ -566,7 +566,7 @@
   "2026-11-28",
   "2026-11-29"
  ],
- "sys": "The phone last synced Wed 25 Nov at 08:06, so nothing from later in the week is filed yet; the evening-recap heartbeat was last written on 11 October.",
+ "sys": "The evening-recap heartbeat was last written on 11 October.",
  "foot": "Winter week 4 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -962,6 +962,13 @@
   ],
   "triggers": [
    {
+    "exercise": "Cable curl",
+    "date": "2026-11-28",
+    "label": "Sat 28 Nov",
+    "from": "50 lb",
+    "to": "55 lb"
+   },
+   {
     "exercise": "Lateral raise",
     "date": "2026-11-25",
     "label": "Wed 25 Nov",
@@ -1037,13 +1044,6 @@
     "label": "Mon 16 Nov",
     "from": "60 lb",
     "to": "75 lb"
-   },
-   {
-    "exercise": "Incline DB press",
-    "date": "2026-11-10",
-    "label": "Tue 10 Nov",
-    "from": "70 lb",
-    "to": "80 lb"
    }
   ],
   "byDay": {
@@ -1063,10 +1063,11 @@
    ],
    "2026-11-28": [
     "Seated leg curl challenge: 20 seconds",
+    "Cable curl: 50 lb → 55 lb",
     "Hyrox done"
    ]
   },
-  "as_of": "2026-11-28"
+  "as_of": "2026-11-29"
  },
  "progress": {
   "evaluable": false,
