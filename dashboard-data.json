@@ -1019,9 +1019,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 17
+   "wods": 18
   },
   "records": [
+   {
+    "exercise": "Leg extension",
+    "challenge": "Hold, then go",
+    "load": "100 lb",
+    "best": "9",
+    "unit": "reps",
+    "date": "2026-11-30",
+    "label": "Mon 30 Nov"
+   },
    {
     "exercise": "Seated leg curl",
     "challenge": "Curl it out, then hold it",
@@ -1120,15 +1129,6 @@
     "unit": "reps",
     "date": "2026-11-10",
     "label": "Tue 10 Nov"
-   },
-   {
-    "exercise": "Cable curl",
-    "challenge": "100 reps in as few sets as you can",
-    "load": "25 lb",
-    "best": "5",
-    "unit": "sets",
-    "date": "2026-11-06",
-    "label": "Fri 6 Nov"
    }
   ],
   "triggers": [
@@ -1217,8 +1217,13 @@
     "to": "75 lb"
    }
   ],
-  "byDay": {},
-  "as_of": "2026-11-29"
+  "byDay": {
+   "2026-11-30": [
+    "Leg extension challenge: 9 reps",
+    "WOD done"
+   ]
+  },
+  "as_of": "2026-11-30"
  },
  "progress": {
   "evaluable": false,
