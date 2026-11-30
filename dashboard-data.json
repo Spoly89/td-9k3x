@@ -654,22 +654,22 @@
  },
  "bank": {
   "opened": "2026-11-02",
-  "on_offer_kj": 600,
+  "on_offer_kj": 650,
   "step_kj": 50,
   "minutes_at": {
-   "170": 59,
-   "200": 50
+   "170": 64,
+   "200": 55
   },
   "biggest": {
-   "kj": 566,
-   "min": 69,
-   "date": "2026-11-20",
-   "label": "Fri 20 Nov"
+   "kj": 628,
+   "min": 71,
+   "date": "2026-11-29",
+   "label": "Sun 29 Nov"
   },
   "season": {
-   "kj": 2895,
-   "rides": 10,
-   "minutes": 362
+   "kj": 3523,
+   "rides": 11,
+   "minutes": 434
   },
   "ladder": [
    {
@@ -694,10 +694,12 @@
    },
    {
     "kj": 600,
-    "now": true
+    "date": "2026-11-29",
+    "short": "29 Nov"
    },
    {
-    "kj": 650
+    "kj": 650,
+    "now": true
    },
    {
     "kj": 700
@@ -722,6 +724,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i216211969",
+    "date": "2026-11-29",
+    "label": "Sun 29 Nov",
+    "kj": 628,
+    "min": 71,
+    "avg_w": 147,
+    "extras": []
+   },
    {
     "id": "i214686983",
     "date": "2026-11-25",
@@ -834,7 +845,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-11-25"
+  "as_of": "2026-11-29"
  },
  "wins": {
   "season": {
@@ -843,8 +854,8 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 2895,
-   "ride_min": 362,
+   "kj": 3523,
+   "ride_min": 434,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
@@ -1065,6 +1076,9 @@
     "Seated leg curl challenge: 20 seconds",
     "Cable curl: 50 lb → 55 lb",
     "Hyrox done"
+   ],
+   "2026-11-29": [
+    "Bank: 628 kJ · 71 min"
    ]
   },
   "as_of": "2026-11-29"
