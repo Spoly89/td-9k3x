@@ -827,9 +827,9 @@
    "label": "Sun 29 Nov"
   },
   "season": {
-   "kj": 3523,
-   "rides": 11,
-   "minutes": 434
+   "kj": 3888,
+   "rides": 12,
+   "minutes": 476
   },
   "ladder": [
    {
@@ -884,6 +884,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i216713382",
+    "date": "2026-11-30",
+    "label": "Mon 30 Nov",
+    "kj": 365,
+    "min": 42,
+    "avg_w": 145,
+    "extras": []
+   },
    {
     "id": "i216211969",
     "date": "2026-11-29",
@@ -1005,7 +1014,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-11-29"
+  "as_of": "2026-11-30"
  },
  "wins": {
   "season": {
@@ -1014,8 +1023,8 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 3523,
-   "ride_min": 434,
+   "kj": 3888,
+   "ride_min": 476,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
@@ -1219,6 +1228,7 @@
   ],
   "byDay": {
    "2026-11-30": [
+    "Bank: 365 kJ · 42 min",
     "Leg extension challenge: 9 reps",
     "WOD done"
    ]
