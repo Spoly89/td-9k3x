@@ -1033,6 +1033,15 @@
   },
   "records": [
    {
+    "exercise": "Incline DB press",
+    "challenge": "Fifty pressed",
+    "load": "40 lb",
+    "best": "3",
+    "unit": "sets",
+    "date": "2026-12-01",
+    "label": "Tue 1 Dec"
+   },
+   {
     "exercise": "Leg extension",
     "challenge": "Hold, then go",
     "load": "100 lb",
@@ -1130,15 +1139,6 @@
     "unit": "doubles",
     "date": "2026-11-11",
     "label": "Wed 11 Nov"
-   },
-   {
-    "exercise": "Chest fly (cable)",
-    "challenge": "Fly into press",
-    "load": "50 lb",
-    "best": "14",
-    "unit": "reps",
-    "date": "2026-11-10",
-    "label": "Tue 10 Nov"
    }
   ],
   "triggers": [
@@ -1235,6 +1235,9 @@
     "Leg extension: 110 lb → 115 lb",
     "Seated leg curl: 70 lb → 80 lb",
     "WOD done"
+   ],
+   "2026-12-01": [
+    "Incline DB press challenge: 3 sets"
    ]
   },
   "as_of": "2026-12-01"
