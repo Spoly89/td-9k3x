@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01",
+ "asOf": "2026-12-04",
  "week": {
   "label": "Winter week 5",
   "start": "2026-11-30",
@@ -7,24 +7,20 @@
   "n": 5
  },
  "quote": {
-  "text": "The purpose of computing is insight, not numbers.",
-  "who": "Richard Hamming",
-  "src": "Numerical Methods for Scientists and Engineers, 1962"
+  "text": "Far better an approximate answer to the right question, which is often vague, than an exact answer to the wrong question, which can always be made precise.",
+  "who": "John W. Tukey",
+  "src": "'The Future of Data Analysis', Annals of Mathematical Statistics, 1962"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-12-01",
-  "asOfIsToday": true,
-  "daysBehind": 0,
-  "readinessIndex": 58,
+  "asOf": "2026-12-02",
+  "asOfIsToday": false,
+  "daysBehind": 2,
+  "readinessIndex": 63,
   "state": "Recovered",
   "status": "good",
   "series": [
-   {
-    "date": "2026-11-04",
-    "idx": 29
-   },
    {
     "date": "2026-11-05",
     "idx": 40
@@ -104,21 +100,25 @@
    {
     "date": "2026-12-01",
     "idx": 58
+   },
+   {
+    "date": "2026-12-02",
+    "idx": 63
    }
   ],
   "drivers": {
    "hr": {
-    "last": 63.9,
+    "last": 65.7,
     "smooth3": 64.0,
-    "baseline": 67.0,
+    "baseline": 66.9,
     "z": 0.7,
-    "min_last": 53.0,
+    "min_last": 55.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 41,
+     "nights": 42,
      "mean_bpm": 0.19,
      "decides_at": 10,
      "limit_bpm": 1.0
@@ -126,16 +126,16 @@
    },
    "rr": {
     "last": 13.1,
-    "smooth3": 13.4,
+    "smooth3": 13.2,
     "baseline": 13.6,
-    "z": 0.6
+    "z": 1.2
    },
    "sleep": {
-    "last_h": 7.8,
-    "avg7": 7.5,
+    "last_h": 7.3,
+    "avg7": 7.6,
     "baseline": 7.4,
-    "z": 0.0,
-    "debt7_vs_need": 5.1,
+    "z": 0.3,
+    "debt7_vs_need": 3.8,
     "need_h": 8.0
    }
   },
@@ -143,7 +143,7 @@
    "flag": false,
    "rr_elevated": false,
    "temp_elevated": false,
-   "last_temp": 36.0
+   "last_temp": 35.9
   },
   "weights": {
    "hr": 0.4,
@@ -242,8 +242,7 @@
       "last": "",
       "beat": ""
      }
-    ],
-    "suggested": "squeeze_fives_140"
+    ]
    },
    "mob": [
     {
@@ -269,7 +268,7 @@
     "ex": [
      {
       "n": "Incline DB press",
-      "s": "2 × 8–12",
+      "s": "80×9/8 ✓",
       "load": "80 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 85",
@@ -277,21 +276,21 @@
      },
      {
       "n": "Chest fly (cable)",
-      "s": "2 × 12–15",
+      "s": "50×12/12 ✓",
       "load": "50 lb",
       "reps": "12–15",
       "trig": "15 on both → 55"
      },
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "3 × 15–20",
+      "s": "25×18/16/15 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on all three → 30"
      },
      {
       "n": "French press",
-      "s": "2 × 8–12",
+      "s": "75×11/11 ✓",
       "load": "75 lb",
       "reps": "8–12",
       "trig": "12 on both → 80"
@@ -339,8 +338,7 @@
       "last": "",
       "beat": ""
      }
-    ],
-    "suggested": "ninety_triples"
+    ]
    },
    "mob": [
     {
@@ -658,7 +656,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "slow_negatives_65"
    },
    "mob": [
     {
@@ -727,7 +726,7 @@
   "2026-12-05",
   "2026-12-06"
  ],
- "sys": "The evening-recap heartbeat was last written on 11 October.",
+ "sys": "Zone-sync errored Thursday evening and this morning's publish was held for this late run; no export since Wednesday's, so the night read is two days old; no weights logged for Wed or Thu.",
  "foot": "Winter week 5 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -1029,7 +1028,7 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 18
+   "wods": 19
   },
   "records": [
    {
@@ -1143,6 +1142,13 @@
   ],
   "triggers": [
    {
+    "exercise": "French press",
+    "date": "2026-12-01",
+    "label": "Tue 1 Dec",
+    "from": "70 lb",
+    "to": "75 lb"
+   },
+   {
     "exercise": "Belt squat",
     "date": "2026-11-30",
     "label": "Mon 30 Nov",
@@ -1218,13 +1224,6 @@
     "label": "Thu 19 Nov",
     "from": "55 lb",
     "to": "60 lb"
-   },
-   {
-    "exercise": "Overhead triceps extension",
-    "date": "2026-11-19",
-    "label": "Thu 19 Nov",
-    "from": "75 lb",
-    "to": "80 lb"
    }
   ],
   "byDay": {
@@ -1237,21 +1236,11 @@
     "WOD done"
    ],
    "2026-12-01": [
-    "Incline DB press challenge: 3 sets"
+    "Incline DB press challenge: 3 sets",
+    "French press: 70 lb → 75 lb",
+    "WOD done"
    ]
   },
-  "as_of": "2026-12-01"
- },
- "progress": {
-  "evaluable": false,
-  "word": null
- },
- "fatigue": {
-  "level": "L2",
-  "word": "elevated",
-  "days_at_level": 55,
-  "changed_today": false,
-  "as_of": "2026-09-13",
-  "evaluable": true
+  "as_of": "2026-12-02"
  }
 }
