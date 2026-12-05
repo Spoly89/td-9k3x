@@ -159,7 +159,7 @@
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "Feet (7 rounds for time, log the time of each set). [TRAIN] On the 3:00 x 7 sets: 10 toes to bar, 50 ft single-KB walking lunges 53/35, 12 single-KB hang snatches. [FITNESS] Same, lunges 35/26. [COMPETE] Same, overhead walking lunges 53/35."
     },
     {
      "key": "runclub",
@@ -260,7 +260,7 @@
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "Front (4 rounds for calories). [TRAIN] 4 sets, 3:00 work / 3:00 rest: 15 burpees over the bar, 12-9-6-3 power cleans (135/95, 155/105, 185/125, 205/145 by round), max cal Echo Bike. [FITNESS] Same, 10-15 burpees over the bar, power cleans 115/75, 125/85, 135/95, 155/105."
     }
    ],
    "hyp": {
@@ -363,12 +363,22 @@
   },
   "2026-12-02": {
    "lab": "Wed 2 Dec",
+   "anchors": [],
+   "mob": []
+  },
+  "2026-12-03": {
+   "lab": "Thu 3 Dec",
+   "anchors": [],
+   "mob": []
+  },
+  "2026-12-04": {
+   "lab": "Fri 4 Dec",
    "anchors": [
     {
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "Brew (for time). [TRAIN] 5 rounds: 10 deadlifts 225/155, 30 double unders, 20 wall balls 20/14, 30 double unders. [FITNESS] 5 rounds: 10 deadlifts 185/135, 50 single unders, 20 wall balls 16/12, 50 single unders."
     }
    ],
    "hyp": {
@@ -376,7 +386,7 @@
     "ex": [
      {
       "n": "Belt squat",
-      "s": "2 × 8–12",
+      "s": "130×12/12 ✓",
       "load": "130 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 140",
@@ -384,21 +394,21 @@
      },
      {
       "n": "Glute raise on the hyper",
-      "s": "2 × 10–15",
+      "s": "10 lb plate×10/10 ✓",
       "load": "bodyweight + 10 lb plate",
       "reps": "10–15",
       "trig": "15 on both → 25 lb plate"
      },
      {
       "n": "Seated leg curl",
-      "s": "1 × 10–15",
+      "s": "75×15 ✓",
       "load": "75 lb",
       "reps": "10–15",
       "trig": "15 → 80"
      },
      {
       "n": "Leg extension",
-      "s": "2 × 12–15",
+      "s": "115×15/15 ✓",
       "load": "115 lb",
       "reps": "12–15",
       "trig": "15 on both → 120"
@@ -446,7 +456,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "doubles_155_minute"
    },
    "mob": [
     {
@@ -457,15 +468,9 @@
     }
    ]
   },
-  "2026-12-03": {
-   "lab": "Thu 3 Dec",
+  "2026-12-05": {
+   "lab": "Sat 5 Dec",
    "anchors": [
-    {
-     "key": "cf",
-     "name": "06:00 · WOD",
-     "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
-    },
     {
      "key": "hyrox",
      "name": "Evening · Hyrox",
@@ -473,7 +478,7 @@
     }
    ],
    "hyp": {
-    "title": "WW5 Upper pull + triceps",
+    "title": "WW5 Upper pull + Arms + delts",
     "ex": [
      {
       "n": "Lat pulldown",
@@ -491,10 +496,17 @@
      },
      {
       "n": "Face pull",
-      "s": "2 × 15–20",
+      "s": "4 × 15–20",
       "load": "105 lb",
       "reps": "15–20",
-      "trig": "20 on both → 110"
+      "trig": "20 on all four → 110"
+     },
+     {
+      "n": "Lateral raise (dumbbell)",
+      "s": "2 × 15–20",
+      "load": "25 lb",
+      "reps": "15–20",
+      "trig": "20 on both → 30"
      },
      {
       "n": "Barbell curl",
@@ -504,12 +516,26 @@
       "trig": "12 on all three → 70"
      },
      {
+      "n": "Cable curl",
+      "s": "2 × 8–12",
+      "load": "55 lb",
+      "reps": "8–12",
+      "trig": "12 on both → 60"
+     },
+     {
       "n": "Overhead triceps extension",
       "s": "0 × 8–12",
       "load": "85 lb",
       "reps": "8–12",
       "trig": "12 on both → 90",
       "chal": true
+     },
+     {
+      "n": "Triceps pushdown",
+      "s": "1 × 12–15",
+      "load": "145 lb",
+      "reps": "12–15",
+      "trig": "15 → 155"
      }
     ]
    },
@@ -556,133 +582,6 @@
      }
     ]
    },
-   "mob": [
-    {
-     "key": "mobcore",
-     "name": "Deadbugs + bodyweight glute bridges",
-     "when": "at the end of the upper-body gym visit; never on a leg day",
-     "min": 5
-    },
-    {
-     "key": "mob9090",
-     "name": "90/90 hip lift with full exhale",
-     "when": "evening wind-down, not within 90 min of a large meal",
-     "min": 4
-    }
-   ]
-  },
-  "2026-12-04": {
-   "lab": "Fri 4 Dec",
-   "anchors": [
-    {
-     "key": "cf",
-     "name": "06:00 · WOD",
-     "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
-    }
-   ],
-   "hyp": {
-    "title": "WW5 Arms + delts",
-    "ex": [
-     {
-      "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
-      "load": "25 lb",
-      "reps": "15–20",
-      "trig": "20 on both → 30"
-     },
-     {
-      "n": "Face pull",
-      "s": "2 × 15–20",
-      "load": "105 lb",
-      "reps": "15–20",
-      "trig": "20 on both → 110"
-     },
-     {
-      "n": "Cable curl",
-      "s": "1 × 8–12",
-      "load": "55 lb",
-      "reps": "8–12",
-      "trig": "12 on all sets → 60",
-      "chal": true
-     },
-     {
-      "n": "Triceps pushdown",
-      "s": "1 × 12–15",
-      "load": "145 lb",
-      "reps": "12–15",
-      "trig": "15 → 155"
-     }
-    ]
-   },
-   "challenge": {
-    "exercise": "Cable curl",
-    "muscle": "Biceps",
-    "replaces": "last_set",
-    "options": [
-     {
-      "key": "slow_negatives_65",
-      "role": "heaviest",
-      "title": "Slow negatives at sixty-five",
-      "sub": "65 lb · curl it up with a small hip drive, lower over four seconds, one set until a lowering speeds up · the score is the reps",
-      "load": "65 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 1,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "curl_into_hammer",
-      "role": "middle",
-      "title": "Bar curl into rope hammer",
-      "sub": "50 lb · straight-bar curl to failure, swap to the rope and hammer curl to failure, no rest · the score is the total reps",
-      "load": "50 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 1,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "one_arm_each_side",
-      "role": "high_rep",
-      "title": "One arm, then the other, twice",
-      "sub": "25 lb · single-arm curl to failure on each side, a minute's rest, then both sides again · the score is the total reps",
-      "load": "25 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 2,
-      "last": "",
-      "beat": ""
-     }
-    ],
-    "suggested": "slow_negatives_65"
-   },
-   "mob": [
-    {
-     "key": "mobcore",
-     "name": "Deadbugs + bodyweight glute bridges",
-     "when": "at the end of the upper-body gym visit; never on a leg day",
-     "min": 5
-    },
-    {
-     "key": "mob9090",
-     "name": "90/90 hip lift with full exhale",
-     "when": "evening wind-down, not within 90 min of a large meal",
-     "min": 4
-    }
-   ]
-  },
-  "2026-12-05": {
-   "lab": "Sat 5 Dec",
-   "anchors": [
-    {
-     "key": "hyrox",
-     "name": "Evening · Hyrox",
-     "sub": "Push as much as you want to."
-    }
-   ],
    "mob": [
     {
      "key": "mobhip",
@@ -1032,6 +931,15 @@
   },
   "records": [
    {
+    "exercise": "Belt squat",
+    "challenge": "Doubles at 155 on the minute",
+    "load": "155 lb",
+    "best": "4",
+    "unit": "minutes",
+    "date": "2026-12-04",
+    "label": "Fri 4 Dec"
+   },
+   {
     "exercise": "Incline DB press",
     "challenge": "Fifty pressed",
     "load": "40 lb",
@@ -1129,15 +1037,6 @@
     "unit": "reps",
     "date": "2026-11-12",
     "label": "Thu 12 Nov"
-   },
-   {
-    "exercise": "Belt squat",
-    "challenge": "Clusters at a heavy load",
-    "load": "140 lb",
-    "best": "8",
-    "unit": "doubles",
-    "date": "2026-11-11",
-    "label": "Wed 11 Nov"
    }
   ],
   "triggers": [
@@ -1239,9 +1138,12 @@
     "Incline DB press challenge: 3 sets",
     "French press: 70 lb → 75 lb",
     "WOD done"
+   ],
+   "2026-12-04": [
+    "Belt squat challenge: 4 minutes"
    ]
   },
-  "as_of": "2026-12-02"
+  "as_of": "2026-12-04"
  },
  "progress": {
   "evaluable": false,
