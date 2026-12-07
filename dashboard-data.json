@@ -1028,9 +1028,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 19
+   "wods": 20
   },
   "records": [
+   {
+    "exercise": "Chest fly (cable)",
+    "challenge": "Squeeze twelves",
+    "load": "45 lb",
+    "best": "24",
+    "unit": "reps",
+    "date": "2026-12-07",
+    "label": "Mon 7 Dec"
+   },
    {
     "exercise": "Belt squat",
     "challenge": "Doubles at 155 on the minute",
@@ -1129,15 +1138,6 @@
     "unit": "fives",
     "date": "2026-11-13",
     "label": "Fri 13 Nov"
-   },
-   {
-    "exercise": "Barbell row",
-    "challenge": "Dead-stop rows",
-    "load": "85 lb",
-    "best": "14",
-    "unit": "reps",
-    "date": "2026-11-12",
-    "label": "Thu 12 Nov"
    }
   ],
   "triggers": [
@@ -1226,7 +1226,12 @@
     "to": "60 lb"
    }
   ],
-  "byDay": {},
+  "byDay": {
+   "2026-12-07": [
+    "Chest fly (cable) challenge: 24 reps",
+    "WOD done"
+   ]
+  },
   "as_of": "2026-12-07"
  },
  "progress": {
