@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-07",
+ "asOf": "2026-12-08",
  "week": {
   "label": "Winter week 6",
   "start": "2026-12-07",
@@ -7,16 +7,16 @@
   "n": 6
  },
  "quote": {
-  "text": "Nothing is too wonderful to be true, if it be consistent with the laws of nature.",
-  "who": "Michael Faraday",
-  "src": "Laboratory diary, entry of 19 March 1849"
+  "text": "Attention is the rarest and purest form of generosity.",
+  "who": "Simone Weil",
+  "src": "Letter to Joë Bousquet, 13 April 1942"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-07",
-  "asOfIsToday": true,
-  "daysBehind": 0,
+  "asOfIsToday": false,
+  "daysBehind": 1,
   "readinessIndex": 53,
   "state": "Steady",
   "status": "ok",
@@ -172,7 +172,7 @@
     "ex": [
      {
       "n": "Incline DB press",
-      "s": "3 × 8–12",
+      "s": "80×10/9/9 ✓",
       "load": "80 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 85"
@@ -187,14 +187,14 @@
      },
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
+      "s": "25×19/15 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on both → 30"
      },
      {
       "n": "French press",
-      "s": "1 × 8–12",
+      "s": "75×12 ✓",
       "load": "75 lb",
       "reps": "8–12",
       "trig": "12 → 80"
@@ -242,8 +242,7 @@
       "last": "",
       "beat": ""
      }
-    ],
-    "suggested": "squeeze_twelves"
+    ]
    },
    "mob": [
     {
@@ -351,7 +350,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "five_second_lowering"
    },
    "mob": [
     {
@@ -726,7 +726,7 @@
   "2026-12-12",
   "2026-12-13"
  ],
- "sys": "Publishing has been on hold since Friday's copy and the evening recap send has sat idle since 11 Oct; no export holds Sunday's night, and the phone last synced Sunday morning.",
+ "sys": "No export for last night yet, so the read is 1 day behind; the evening recap task last reported on 11 Oct.",
  "foot": "Winter week 6 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
