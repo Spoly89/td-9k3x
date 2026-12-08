@@ -1032,6 +1032,15 @@
   },
   "records": [
    {
+    "exercise": "Seated leg curl",
+    "challenge": "Ninety-five, rest-pause to twenty",
+    "load": "95 lb",
+    "best": "2",
+    "unit": "mini-sets",
+    "date": "2026-12-08",
+    "label": "Tue 8 Dec"
+   },
+   {
     "exercise": "Chest fly (cable)",
     "challenge": "Squeeze twelves",
     "load": "45 lb",
@@ -1129,15 +1138,6 @@
     "unit": "reps",
     "date": "2026-11-16",
     "label": "Mon 16 Nov"
-   },
-   {
-    "exercise": "Triceps pushdown",
-    "challenge": "Myo-reps",
-    "load": "115 lb",
-    "best": "6",
-    "unit": "fives",
-    "date": "2026-11-13",
-    "label": "Fri 13 Nov"
    }
   ],
   "triggers": [
@@ -1230,9 +1230,12 @@
    "2026-12-07": [
     "Chest fly (cable) challenge: 24 reps",
     "WOD done"
+   ],
+   "2026-12-08": [
+    "Seated leg curl challenge: 2 mini-sets"
    ]
   },
-  "as_of": "2026-12-07"
+  "as_of": "2026-12-08"
  },
  "progress": {
   "evaluable": false,
