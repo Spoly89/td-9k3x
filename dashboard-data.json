@@ -827,9 +827,9 @@
    "label": "Sun 29 Nov"
   },
   "season": {
-   "kj": 3888,
-   "rides": 12,
-   "minutes": 476
+   "kj": 4469,
+   "rides": 13,
+   "minutes": 536
   },
   "ladder": [
    {
@@ -884,6 +884,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i220135219",
+    "date": "2026-12-08",
+    "label": "Tue 8 Dec",
+    "kj": 581,
+    "min": 60,
+    "avg_w": 161,
+    "extras": []
+   },
    {
     "id": "i216713382",
     "date": "2026-11-30",
@@ -1014,7 +1023,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-11-30"
+  "as_of": "2026-12-08"
  },
  "wins": {
   "season": {
@@ -1023,12 +1032,12 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 3888,
-   "ride_min": 476,
+   "kj": 4469,
+   "ride_min": 536,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 20
+   "wods": 21
   },
   "records": [
    {
@@ -1232,7 +1241,9 @@
     "WOD done"
    ],
    "2026-12-08": [
-    "Seated leg curl challenge: 2 mini-sets"
+    "Bank: 581 kJ · 60 min",
+    "Seated leg curl challenge: 2 mini-sets",
+    "WOD done"
    ]
   },
   "as_of": "2026-12-08"
