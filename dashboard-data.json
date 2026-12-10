@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09",
+ "asOf": "2026-12-10",
  "week": {
   "label": "Winter week 6",
   "start": "2026-12-07",
@@ -7,16 +7,16 @@
   "n": 6
  },
  "quote": {
-  "text": "Above all, do not lose your desire to walk: every day I walk myself into a state of well-being and walk away from every illness.",
-  "who": "Søren Kierkegaard",
-  "src": "Letter to Henriette Lund, 1847"
+  "text": "A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness.",
+  "who": "Alfred Korzybski",
+  "src": "Science and Sanity, 1933"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-09",
-  "asOfIsToday": true,
-  "daysBehind": 0,
+  "asOfIsToday": false,
+  "daysBehind": 1,
   "readinessIndex": 49,
   "state": "Steady",
   "status": "ok",
@@ -556,7 +556,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "wide_into_close"
    },
    "mob": [
     {
@@ -727,7 +728,7 @@
   "2026-12-12",
   "2026-12-13"
  ],
- "sys": "The PC scripts have not run since 22:00 last night (no 05:20 intervals fetch, no 05:47 publish), so today's card reaches the phone at the 19:06 publish unless the deploy is run by hand.",
+ "sys": "The evening-recap heartbeat was last written on 11 Oct, and there is no Health export for last night yet, so the night's read is from 9 Dec, one day old.",
  "foot": "Winter week 6 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -1038,7 +1039,7 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 21
+   "wods": 22
   },
   "records": [
    {
@@ -1250,10 +1251,11 @@
    ],
    "2026-12-09": [
     "Belt squat challenge: 8 reps",
-    "Leg extension: 115 lb → 120 lb"
+    "Leg extension: 115 lb → 120 lb",
+    "WOD done"
    ]
   },
-  "as_of": "2026-12-09"
+  "as_of": "2026-12-10"
  },
  "progress": {
   "evaluable": false,
