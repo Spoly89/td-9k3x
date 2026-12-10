@@ -1039,9 +1039,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 1,
-   "wods": 22
+   "wods": 23
   },
   "records": [
+   {
+    "exercise": "Lat pulldown",
+    "challenge": "Ladder to 270",
+    "load": "230 → 270 lb",
+    "best": "3",
+    "unit": "reps",
+    "date": "2026-12-10",
+    "label": "Thu 10 Dec"
+   },
    {
     "exercise": "Belt squat",
     "challenge": "Two-second pause at depth",
@@ -1140,15 +1149,6 @@
     "unit": "reps",
     "date": "2026-11-18",
     "label": "Wed 18 Nov"
-   },
-   {
-    "exercise": "Lateral raise (dumbbell)",
-    "challenge": "Down the rack twice",
-    "load": "25 → 10 lb",
-    "best": "67",
-    "unit": "reps",
-    "date": "2026-11-17",
-    "label": "Tue 17 Nov"
    }
   ],
   "triggers": [
@@ -1252,6 +1252,10 @@
    "2026-12-09": [
     "Belt squat challenge: 8 reps",
     "Leg extension: 115 lb → 120 lb",
+    "WOD done"
+   ],
+   "2026-12-10": [
+    "Lat pulldown challenge: 3 reps",
     "WOD done"
    ]
   },
