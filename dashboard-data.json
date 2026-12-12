@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10",
+ "asOf": "2026-12-11",
  "week": {
   "label": "Winter week 6",
   "start": "2026-12-07",
@@ -7,24 +7,20 @@
   "n": 6
  },
  "quote": {
-  "text": "A map is not the territory it represents, but, if correct, it has a similar structure to the territory, which accounts for its usefulness.",
-  "who": "Alfred Korzybski",
-  "src": "Science and Sanity, 1933"
+  "text": "Essentially, all models are wrong, but some are useful.",
+  "who": "George E. P. Box",
+  "src": "Empirical Model-Building and Response Surfaces (with Norman Draper), 1987"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-12-09",
-  "asOfIsToday": false,
-  "daysBehind": 1,
+  "asOf": "2026-12-11",
+  "asOfIsToday": true,
+  "daysBehind": 0,
   "readinessIndex": 49,
   "state": "Steady",
   "status": "ok",
   "series": [
-   {
-    "date": "2026-11-09",
-    "idx": 42
-   },
    {
     "date": "2026-11-10",
     "idx": 48
@@ -104,46 +100,50 @@
    {
     "date": "2026-12-09",
     "idx": 49
+   },
+   {
+    "date": "2026-12-11",
+    "idx": 49
    }
   ],
   "drivers": {
    "hr": {
-    "last": 68.7,
-    "smooth3": 68.1,
-    "baseline": 67.1,
-    "z": -0.2,
-    "min_last": 58.0,
+    "last": 66.2,
+    "smooth3": 67.1,
+    "baseline": 67.0,
+    "z": -0.0,
+    "min_last": 59.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 45,
-     "mean_bpm": 0.19,
+     "nights": 46,
+     "mean_bpm": 0.2,
      "decides_at": 10,
      "limit_bpm": 1.0
     }
    },
    "rr": {
-    "last": 13.6,
+    "last": 13.9,
     "smooth3": 13.7,
     "baseline": 13.6,
-    "z": -0.2
+    "z": -0.4
    },
    "sleep": {
-    "last_h": 8.2,
-    "avg7": 7.7,
+    "last_h": 7.2,
+    "avg7": 7.5,
     "baseline": 7.4,
-    "z": 0.3,
-    "debt7_vs_need": 2.9,
+    "z": 0.1,
+    "debt7_vs_need": 3.7,
     "need_h": 8.0
    }
   },
   "illness": {
-   "flag": false,
+   "flag": true,
    "rr_elevated": false,
-   "temp_elevated": false,
-   "last_temp": 35.5
+   "temp_elevated": true,
+   "last_temp": 36.5
   },
   "weights": {
    "hr": 0.4,
@@ -479,7 +479,7 @@
     "ex": [
      {
       "n": "Lat pulldown",
-      "s": "2 × 8–12",
+      "s": "240×12/12 ✓",
       "load": "240 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 250",
@@ -487,28 +487,28 @@
      },
      {
       "n": "Barbell row",
-      "s": "2 × 8–12",
+      "s": "100×12/12 ✓",
       "load": "100 lb",
       "reps": "8–12",
       "trig": "12 on both → 105"
      },
      {
       "n": "Face pull",
-      "s": "3 × 15–20",
+      "s": "105×20/20/20 ✓",
       "load": "105 lb",
       "reps": "15–20",
       "trig": "20 on all three → 110"
      },
      {
       "n": "Barbell curl",
-      "s": "3 × 8–12",
+      "s": "65×10/10/9 ✓",
       "load": "65 lb",
       "reps": "8–12",
       "trig": "12 on all three → 70"
      },
      {
       "n": "Overhead triceps extension",
-      "s": "1 × 8–12",
+      "s": "85×9 ✓",
       "load": "85 lb",
       "reps": "8–12",
       "trig": "12 → 90"
@@ -589,21 +589,21 @@
     "ex": [
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
+      "s": "25×18/17 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on both → 30"
      },
      {
       "n": "Face pull",
-      "s": "2 × 15–20",
+      "s": "105×20/20 ✓",
       "load": "105 lb",
       "reps": "15–20",
       "trig": "20 on both → 110"
      },
      {
       "n": "Cable curl",
-      "s": "2 × 8–12",
+      "s": "55×10/8 ✓",
       "load": "55 lb",
       "reps": "8–12",
       "trig": "12 on both → 60"
@@ -659,7 +659,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "ten_then_lockout"
    },
    "mob": [
     {
@@ -728,7 +729,7 @@
   "2026-12-12",
   "2026-12-13"
  ],
- "sys": "The evening-recap heartbeat was last written on 11 Oct, and there is no Health export for last night yet, so the night's read is from 9 Dec, one day old.",
+ "sys": "This morning's refresh ran late (about 08:15), so the phone kept yesterday's copy until now; the evening-recap heartbeat was last written on 11 Oct.",
  "foot": "Winter week 6 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -1043,6 +1044,15 @@
   },
   "records": [
    {
+    "exercise": "Triceps pushdown",
+    "challenge": "Twenty-ones at ninety",
+    "load": "90 lb",
+    "best": "21",
+    "unit": "reps",
+    "date": "2026-12-11",
+    "label": "Fri 11 Dec"
+   },
+   {
     "exercise": "Lat pulldown",
     "challenge": "Ladder to 270",
     "load": "230 → 270 lb",
@@ -1140,18 +1150,23 @@
     "unit": "pauses",
     "date": "2026-11-19",
     "label": "Thu 19 Nov"
-   },
-   {
-    "exercise": "Belt squat",
-    "challenge": "One-and-a-half squats",
-    "load": "110 lb",
-    "best": "6",
-    "unit": "reps",
-    "date": "2026-11-18",
-    "label": "Wed 18 Nov"
    }
   ],
   "triggers": [
+   {
+    "exercise": "Lat pulldown",
+    "date": "2026-12-10",
+    "label": "Thu 10 Dec",
+    "from": "230 lb",
+    "to": "240 lb"
+   },
+   {
+    "exercise": "Barbell curl",
+    "date": "2026-12-10",
+    "label": "Thu 10 Dec",
+    "from": "60 lb",
+    "to": "65 lb"
+   },
    {
     "exercise": "Leg extension",
     "date": "2026-12-09",
@@ -1221,20 +1236,6 @@
     "label": "Wed 25 Nov",
     "from": "95 lb",
     "to": "100 lb"
-   },
-   {
-    "exercise": "Face pull",
-    "date": "2026-11-25",
-    "label": "Wed 25 Nov",
-    "from": "100 lb",
-    "to": "105 lb"
-   },
-   {
-    "exercise": "Overhead triceps extension",
-    "date": "2026-11-25",
-    "label": "Wed 25 Nov",
-    "from": "80 lb",
-    "to": "85 lb"
    }
   ],
   "byDay": {
@@ -1256,10 +1257,15 @@
    ],
    "2026-12-10": [
     "Lat pulldown challenge: 3 reps",
+    "Lat pulldown: 230 lb → 240 lb",
+    "Barbell curl: 60 lb → 65 lb",
     "WOD done"
+   ],
+   "2026-12-11": [
+    "Triceps pushdown challenge: 21 reps"
    ]
   },
-  "as_of": "2026-12-10"
+  "as_of": "2026-12-11"
  },
  "progress": {
   "evaluable": false,
