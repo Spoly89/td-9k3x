@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11",
+ "asOf": "2026-12-12",
  "week": {
   "label": "Winter week 6",
   "start": "2026-12-07",
@@ -7,16 +7,16 @@
   "n": 6
  },
  "quote": {
-  "text": "Essentially, all models are wrong, but some are useful.",
-  "who": "George E. P. Box",
-  "src": "Empirical Model-Building and Response Surfaces (with Norman Draper), 1987"
+  "text": "A wealth of information creates a poverty of attention.",
+  "who": "Herbert A. Simon",
+  "src": "Designing Organizations for an Information-Rich World, 1971"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-11",
-  "asOfIsToday": true,
-  "daysBehind": 0,
+  "asOfIsToday": false,
+  "daysBehind": 1,
   "readinessIndex": 49,
   "state": "Steady",
   "status": "ok",
@@ -729,7 +729,7 @@
   "2026-12-12",
   "2026-12-13"
  ],
- "sys": "This morning's refresh ran late (about 08:15), so the phone kept yesterday's copy until now; the evening-recap heartbeat was last written on 11 Oct.",
+ "sys": "No Health export for last night yet, so the read is from Friday's night; the phone last synced Fri 11 Dec 07:22, and the evening-recap heartbeat was last written on 11 Oct.",
  "foot": "Winter week 6 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
