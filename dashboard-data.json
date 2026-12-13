@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12",
+ "asOf": "2026-12-13",
  "week": {
   "label": "Winter week 6",
   "start": "2026-12-07",
@@ -7,24 +7,20 @@
   "n": 6
  },
  "quote": {
-  "text": "A wealth of information creates a poverty of attention.",
-  "who": "Herbert A. Simon",
-  "src": "Designing Organizations for an Information-Rich World, 1971"
+  "text": "One of the symptoms of an approaching nervous breakdown is the belief that one's work is terribly important.",
+  "who": "Bertrand Russell",
+  "src": "The Conquest of Happiness, 1930"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-12-11",
-  "asOfIsToday": false,
-  "daysBehind": 1,
-  "readinessIndex": 49,
+  "asOf": "2026-12-13",
+  "asOfIsToday": true,
+  "daysBehind": 0,
+  "readinessIndex": 50,
   "state": "Steady",
   "status": "ok",
   "series": [
-   {
-    "date": "2026-11-10",
-    "idx": 48
-   },
    {
     "date": "2026-11-11",
     "idx": 48
@@ -104,46 +100,50 @@
    {
     "date": "2026-12-11",
     "idx": 49
+   },
+   {
+    "date": "2026-12-13",
+    "idx": 50
    }
   ],
   "drivers": {
    "hr": {
-    "last": 66.2,
-    "smooth3": 67.1,
+    "last": 69.7,
+    "smooth3": 68.2,
     "baseline": 67.0,
-    "z": -0.0,
-    "min_last": 59.0,
+    "z": -0.3,
+    "min_last": 58.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 46,
-     "mean_bpm": 0.2,
+     "nights": 47,
+     "mean_bpm": 0.21,
      "decides_at": 10,
      "limit_bpm": 1.0
     }
    },
    "rr": {
-    "last": 13.9,
-    "smooth3": 13.7,
+    "last": 13.4,
+    "smooth3": 13.6,
     "baseline": 13.6,
-    "z": -0.4
+    "z": -0.1
    },
    "sleep": {
-    "last_h": 7.2,
-    "avg7": 7.5,
+    "last_h": 8.2,
+    "avg7": 7.7,
     "baseline": 7.4,
-    "z": 0.1,
-    "debt7_vs_need": 3.7,
+    "z": 0.3,
+    "debt7_vs_need": 2.6,
     "need_h": 8.0
    }
   },
   "illness": {
-   "flag": true,
+   "flag": false,
    "rr_elevated": false,
-   "temp_elevated": true,
-   "last_temp": 36.5
+   "temp_elevated": false,
+   "last_temp": 35.5
   },
   "weights": {
    "hr": 0.4,
@@ -729,7 +729,7 @@
   "2026-12-12",
   "2026-12-13"
  ],
- "sys": "No Health export for last night yet, so the read is from Friday's night; the phone last synced Fri 11 Dec 07:22, and the evening-recap heartbeat was last written on 11 Oct.",
+ "sys": "The evening-recap heartbeat was last written on 11 Oct.",
  "foot": "Winter week 6 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
