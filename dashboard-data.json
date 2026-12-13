@@ -1039,7 +1039,7 @@
    "ride_min": 536,
    "run_km": 0.0,
    "run_min": 0,
-   "hyrox": 1,
+   "hyrox": 2,
    "wods": 23
   },
   "records": [
@@ -1263,9 +1263,12 @@
    ],
    "2026-12-11": [
     "Triceps pushdown challenge: 21 reps"
+   ],
+   "2026-12-12": [
+    "Hyrox done"
    ]
   },
-  "as_of": "2026-12-11"
+  "as_of": "2026-12-12"
  },
  "progress": {
   "evaluable": false,
