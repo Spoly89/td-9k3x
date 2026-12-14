@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13",
+ "asOf": "2026-12-14",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,16 +7,16 @@
   "n": 7
  },
  "quote": {
-  "text": "One of the symptoms of an approaching nervous breakdown is the belief that one's work is terribly important.",
-  "who": "Bertrand Russell",
-  "src": "The Conquest of Happiness, 1930"
+  "text": "A foolish consistency is the hobgoblin of little minds.",
+  "who": "Ralph Waldo Emerson",
+  "src": "Self-Reliance, Essays: First Series, 1841"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-13",
-  "asOfIsToday": true,
-  "daysBehind": 0,
+  "asOfIsToday": false,
+  "daysBehind": 1,
   "readinessIndex": 50,
   "state": "Steady",
   "status": "ok",
@@ -242,7 +242,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "five_150_then_100"
    },
    "mob": [
     {
@@ -725,7 +726,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "The evening-recap heartbeat was last written on 11 Oct.",
+ "sys": "Sunday's weekly recap email did not go out (stale outbox from 11 Oct) and the evening-recap heartbeat was last written 11 Oct; no Health export for last night yet, so the read is one day old; the phone last synced Sat 12 Dec.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
