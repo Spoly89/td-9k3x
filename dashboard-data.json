@@ -1046,7 +1046,7 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 23
+   "wods": 24
   },
   "records": [
    {
@@ -1244,8 +1244,12 @@
     "to": "100 lb"
    }
   ],
-  "byDay": {},
-  "as_of": "2026-12-13"
+  "byDay": {
+   "2026-12-14": [
+    "WOD done"
+   ]
+  },
+  "as_of": "2026-12-14"
  },
  "progress": {
   "evaluable": false,
