@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14",
+ "asOf": "2026-12-15",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,16 +7,16 @@
   "n": 7
  },
  "quote": {
-  "text": "A foolish consistency is the hobgoblin of little minds.",
-  "who": "Ralph Waldo Emerson",
-  "src": "Self-Reliance, Essays: First Series, 1841"
+  "text": "Extraordinary claims require extraordinary evidence.",
+  "who": "Carl Sagan",
+  "src": "Cosmos, episode 12, \"Encyclopaedia Galactica\", 1980"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-13",
   "asOfIsToday": false,
-  "daysBehind": 1,
+  "daysBehind": 2,
   "readinessIndex": 50,
   "state": "Steady",
   "status": "ok",
@@ -172,7 +172,7 @@
     "ex": [
      {
       "n": "Belt squat",
-      "s": "3 × 6–10",
+      "s": "140 × 10/8/8 ✓",
       "load": "140 lb",
       "reps": "6–10",
       "trig": "10 on all sets → 150",
@@ -180,21 +180,21 @@
      },
      {
       "n": "Leg extension",
-      "s": "3 × 10–15",
+      "s": "115 × 13/13/13 ✓",
       "load": "115 lb",
       "reps": "10–15",
       "trig": "15 on all sets → 120"
      },
      {
       "n": "Seated leg curl",
-      "s": "4 × 8–12",
+      "s": "85 × 12/12/12/12 ✓",
       "load": "85 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 90"
      },
      {
       "n": "Tibialis raise",
-      "s": "2 × 15–20",
+      "s": "20 × 15/15 ✓",
       "load": "20 lb",
       "reps": "15–20",
       "trig": "20 on both → 25"
@@ -339,7 +339,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "myo_reps_twenty"
    },
    "mob": [
     {
@@ -726,7 +727,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "Sunday's weekly recap email did not go out (stale outbox from 11 Oct) and the evening-recap heartbeat was last written 11 Oct; no Health export for last night yet, so the read is one day old; the phone last synced Sat 12 Dec.",
+ "sys": "The evening-recap heartbeat was last written 11 Oct; no Health export for last night yet, so the read is two days behind.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -1160,6 +1161,13 @@
   ],
   "triggers": [
    {
+    "exercise": "Seated leg curl",
+    "date": "2026-12-14",
+    "label": "Mon 14 Dec",
+    "from": "80 lb",
+    "to": "85 lb"
+   },
+   {
     "exercise": "Lat pulldown",
     "date": "2026-12-10",
     "label": "Thu 10 Dec",
@@ -1235,21 +1243,15 @@
     "label": "Wed 25 Nov",
     "from": "20 lb",
     "to": "25 lb"
-   },
-   {
-    "exercise": "Barbell row",
-    "date": "2026-11-25",
-    "label": "Wed 25 Nov",
-    "from": "95 lb",
-    "to": "100 lb"
    }
   ],
   "byDay": {
    "2026-12-14": [
+    "Seated leg curl: 80 lb → 85 lb",
     "WOD done"
    ]
   },
-  "as_of": "2026-12-14"
+  "as_of": "2026-12-15"
  },
  "progress": {
   "evaluable": false,
