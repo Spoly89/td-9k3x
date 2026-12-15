@@ -1051,6 +1051,15 @@
   },
   "records": [
    {
+    "exercise": "Lateral raise (dumbbell)",
+    "challenge": "Myo-reps at twenty",
+    "load": "20 lb",
+    "best": "5",
+    "unit": "mini-sets",
+    "date": "2026-12-15",
+    "label": "Tue 15 Dec"
+   },
+   {
     "exercise": "Triceps pushdown",
     "challenge": "Twenty-ones at ninety",
     "load": "90 lb",
@@ -1148,15 +1157,6 @@
     "unit": "mini-sets",
     "date": "2026-11-20",
     "label": "Fri 20 Nov"
-   },
-   {
-    "exercise": "Face pull",
-    "challenge": "Twenty-five at 120",
-    "load": "120 lb",
-    "best": "1",
-    "unit": "pauses",
-    "date": "2026-11-19",
-    "label": "Thu 19 Nov"
    }
   ],
   "triggers": [
@@ -1249,6 +1249,9 @@
    "2026-12-14": [
     "Seated leg curl: 80 lb → 85 lb",
     "WOD done"
+   ],
+   "2026-12-15": [
+    "Lateral raise (dumbbell) challenge: 5 mini-sets"
    ]
   },
   "as_of": "2026-12-15"
