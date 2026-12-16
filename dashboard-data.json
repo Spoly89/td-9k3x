@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15",
+ "asOf": "2026-12-16",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,16 +7,16 @@
   "n": 7
  },
  "quote": {
-  "text": "Extraordinary claims require extraordinary evidence.",
-  "who": "Carl Sagan",
-  "src": "Cosmos, episode 12, \"Encyclopaedia Galactica\", 1980"
+  "text": "It is a capital mistake to theorize before one has data. Insensibly one begins to twist facts to suit theories, instead of theories to suit facts.",
+  "who": "Arthur Conan Doyle",
+  "src": "A Scandal in Bohemia (Sherlock Holmes), The Strand Magazine, 1891"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-13",
   "asOfIsToday": false,
-  "daysBehind": 2,
+  "daysBehind": 3,
   "readinessIndex": 50,
   "state": "Steady",
   "status": "ok",
@@ -269,14 +269,14 @@
     "ex": [
      {
       "n": "Incline DB press",
-      "s": "3 × 8–12",
+      "s": "80 × 10/10/8 ✓",
       "load": "80 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 85"
      },
      {
       "n": "Chest fly (cable)",
-      "s": "2 × 12–15",
+      "s": "50 × 15/12 ✓",
       "load": "50 lb",
       "reps": "12–15",
       "trig": "15 on both → 55"
@@ -448,7 +448,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "three_second_squeeze"
    },
    "mob": [
     {
@@ -727,7 +728,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "The evening-recap heartbeat was last written 11 Oct; no Health export for last night yet, so the read is two days behind.",
+ "sys": "The evening-recap heartbeat was last written 11 Oct; no Health export since the night of 13 Dec, so the read is three days behind; the phone last synced Tue 15 Dec at 10:35.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
