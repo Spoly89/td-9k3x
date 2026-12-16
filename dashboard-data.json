@@ -1048,9 +1048,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 24
+   "wods": 25
   },
   "records": [
+   {
+    "exercise": "Seated leg curl",
+    "challenge": "Run the stack down",
+    "load": "80 → 40 lb",
+    "best": "30",
+    "unit": "reps",
+    "date": "2026-12-16",
+    "label": "Wed 16 Dec"
+   },
    {
     "exercise": "Lateral raise (dumbbell)",
     "challenge": "Myo-reps at twenty",
@@ -1149,15 +1158,6 @@
     "unit": "reps",
     "date": "2026-11-25",
     "label": "Wed 25 Nov"
-   },
-   {
-    "exercise": "Cable curl",
-    "challenge": "Fours with fifteen breaths",
-    "load": "45 lb",
-    "best": "4",
-    "unit": "mini-sets",
-    "date": "2026-11-20",
-    "label": "Fri 20 Nov"
    }
   ],
   "triggers": [
@@ -1253,9 +1253,13 @@
    ],
    "2026-12-15": [
     "Lateral raise (dumbbell) challenge: 5 mini-sets"
+   ],
+   "2026-12-16": [
+    "Seated leg curl challenge: 30 reps",
+    "WOD done"
    ]
   },
-  "as_of": "2026-12-15"
+  "as_of": "2026-12-16"
  },
  "progress": {
   "evaluable": false,
