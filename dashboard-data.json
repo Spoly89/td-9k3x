@@ -829,9 +829,9 @@
    "label": "Sun 13 Dec"
   },
   "season": {
-   "kj": 5109,
-   "rides": 14,
-   "minutes": 605
+   "kj": 5702,
+   "rides": 15,
+   "minutes": 665
   },
   "ladder": [
    {
@@ -886,6 +886,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i223736953",
+    "date": "2026-12-16",
+    "label": "Wed 16 Dec",
+    "kj": 592,
+    "min": 60,
+    "avg_w": 165,
+    "extras": []
+   },
    {
     "id": "i222368382",
     "date": "2026-12-13",
@@ -1034,7 +1043,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-12-13"
+  "as_of": "2026-12-16"
  },
  "wins": {
   "season": {
@@ -1043,8 +1052,8 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 5109,
-   "ride_min": 605,
+   "kj": 5702,
+   "ride_min": 665,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
@@ -1255,6 +1264,7 @@
     "Lateral raise (dumbbell) challenge: 5 mini-sets"
    ],
    "2026-12-16": [
+    "Bank: 592 kJ · 60 min",
     "Seated leg curl challenge: 30 reps",
     "WOD done"
    ]
