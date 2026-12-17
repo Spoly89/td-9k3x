@@ -1058,9 +1058,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 25
+   "wods": 26
   },
   "records": [
+   {
+    "exercise": "Barbell row",
+    "challenge": "Ladder at ninety-five",
+    "load": "95 lb",
+    "best": "40",
+    "unit": "reps",
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec"
+   },
    {
     "exercise": "Seated leg curl",
     "challenge": "Run the stack down",
@@ -1159,15 +1168,6 @@
     "unit": "seconds",
     "date": "2026-11-28",
     "label": "Sat 28 Nov"
-   },
-   {
-    "exercise": "Barbell curl",
-    "challenge": "Strip the bar twice",
-    "load": "60 → 30 lb",
-    "best": "24",
-    "unit": "reps",
-    "date": "2026-11-25",
-    "label": "Wed 25 Nov"
    }
   ],
   "triggers": [
@@ -1268,6 +1268,10 @@
     "Bank: 592 kJ · 60 min",
     "Seated leg curl challenge: 30 reps",
     "Leg extension: 115 lb → 120 lb",
+    "WOD done"
+   ],
+   "2026-12-17": [
+    "Barbell row challenge: 40 reps",
     "WOD done"
    ]
   },
