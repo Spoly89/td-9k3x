@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,24 +7,20 @@
   "n": 7
  },
  "quote": {
-  "text": "Life is like riding a bicycle. To keep your balance you must keep moving.",
-  "who": "Albert Einstein",
-  "src": "Letter to his son Eduard, 5 February 1930"
+  "text": "Now, here, you see, it takes all the running you can do, to keep in the same place.",
+  "who": "Lewis Carroll",
+  "src": "Through the Looking-Glass, chapter 2 (1871)"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "asOfIsToday": true,
   "daysBehind": 0,
   "readinessIndex": 46,
   "state": "Steady",
   "status": "ok",
   "series": [
-   {
-    "date": "2026-11-12",
-    "idx": 49
-   },
    {
     "date": "2026-11-14",
     "idx": 54
@@ -104,46 +100,50 @@
    {
     "date": "2026-12-17",
     "idx": 46
+   },
+   {
+    "date": "2026-12-18",
+    "idx": 46
    }
   ],
   "drivers": {
    "hr": {
-    "last": 69.3,
-    "smooth3": 68.4,
-    "baseline": 67.0,
-    "z": -0.4,
-    "min_last": 62.0,
+    "last": 67.9,
+    "smooth3": 69.0,
+    "baseline": 67.1,
+    "z": -0.5,
+    "min_last": 58.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 48,
+     "nights": 49,
      "mean_bpm": 0.21,
      "decides_at": 10,
      "limit_bpm": 1.0
     }
    },
    "rr": {
-    "last": 14.1,
+    "last": 13.8,
     "smooth3": 13.8,
     "baseline": 13.6,
-    "z": -0.6
+    "z": -0.4
    },
    "sleep": {
-    "last_h": 7.1,
+    "last_h": 7.4,
     "avg7": 7.6,
     "baseline": 7.4,
     "z": 0.2,
-    "debt7_vs_need": 3.3,
+    "debt7_vs_need": 3.2,
     "need_h": 8.0
    }
   },
   "illness": {
-   "flag": false,
+   "flag": true,
    "rr_elevated": false,
-   "temp_elevated": false,
-   "last_temp": 35.6
+   "temp_elevated": true,
+   "last_temp": 36.8
   },
   "weights": {
    "hr": 0.4,
@@ -480,14 +480,14 @@
     "ex": [
      {
       "n": "Lat pulldown",
-      "s": "2 × 8–12",
+      "s": "250 × 9/8 ✓",
       "load": "250 lb",
       "reps": "8–12",
       "trig": "12 on both → 260"
      },
      {
       "n": "Barbell row",
-      "s": "1 × 8–12",
+      "s": "105 × 12 ✓",
       "load": "105 lb",
       "reps": "8–12",
       "trig": "12 → 110",
@@ -495,21 +495,21 @@
      },
      {
       "n": "Face pull",
-      "s": "3 × 15–20",
+      "s": "110 × 17/17/17 ✓",
       "load": "110 lb",
       "reps": "15–20",
       "trig": "20 on all three → 115"
      },
      {
       "n": "Barbell curl",
-      "s": "3 × 8–12",
+      "s": "65 × 8/9/9 ✓",
       "load": "65 lb",
       "reps": "8–12",
       "trig": "12 on all three → 70"
      },
      {
       "n": "Overhead triceps extension",
-      "s": "1 × 8–12",
+      "s": "85 × 10 ✓",
       "load": "85 lb",
       "reps": "8–12",
       "trig": "12 → 90"
@@ -660,7 +660,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "rep_a_minute_90"
    },
    "mob": [
     {
@@ -729,7 +730,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "The phone last synced Wed 16 Dec at 10:31; the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "The phone last synced Thu 17 Dec at 07:50; the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -1172,6 +1173,27 @@
   ],
   "triggers": [
    {
+    "exercise": "Lat pulldown",
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec",
+    "from": "240 lb",
+    "to": "250 lb"
+   },
+   {
+    "exercise": "Barbell row",
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec",
+    "from": "100 lb",
+    "to": "105 lb"
+   },
+   {
+    "exercise": "Face pull",
+    "date": "2026-12-17",
+    "label": "Thu 17 Dec",
+    "from": "105 lb",
+    "to": "110 lb"
+   },
+   {
     "exercise": "Leg extension",
     "date": "2026-12-16",
     "label": "Wed 16 Dec",
@@ -1233,27 +1255,6 @@
     "label": "Mon 30 Nov",
     "from": "130 lb",
     "to": "140 lb"
-   },
-   {
-    "exercise": "Leg extension",
-    "date": "2026-11-30",
-    "label": "Mon 30 Nov",
-    "from": "110 lb",
-    "to": "115 lb"
-   },
-   {
-    "exercise": "Seated leg curl",
-    "date": "2026-11-30",
-    "label": "Mon 30 Nov",
-    "from": "70 lb",
-    "to": "80 lb"
-   },
-   {
-    "exercise": "Cable curl",
-    "date": "2026-11-28",
-    "label": "Sat 28 Nov",
-    "from": "50 lb",
-    "to": "55 lb"
    }
   ],
   "byDay": {
@@ -1272,10 +1273,13 @@
    ],
    "2026-12-17": [
     "Barbell row challenge: 40 reps",
+    "Lat pulldown: 240 lb → 250 lb",
+    "Barbell row: 100 lb → 105 lb",
+    "Face pull: 105 lb → 110 lb",
     "WOD done"
    ]
   },
-  "as_of": "2026-12-17"
+  "as_of": "2026-12-18"
  },
  "progress": {
   "evaluable": false,
