@@ -1059,9 +1059,18 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 26
+   "wods": 27
   },
   "records": [
+   {
+    "exercise": "Face pull",
+    "challenge": "Fifteens for five minutes",
+    "load": "55 lb",
+    "best": "5",
+    "unit": "rounds",
+    "date": "2026-12-18",
+    "label": "Fri 18 Dec"
+   },
    {
     "exercise": "Barbell row",
     "challenge": "Ladder at ninety-five",
@@ -1160,15 +1169,6 @@
     "unit": "reps",
     "date": "2026-11-30",
     "label": "Mon 30 Nov"
-   },
-   {
-    "exercise": "Seated leg curl",
-    "challenge": "Curl it out, then hold it",
-    "load": "45 lb",
-    "best": "20",
-    "unit": "seconds",
-    "date": "2026-11-28",
-    "label": "Sat 28 Nov"
    }
   ],
   "triggers": [
@@ -1276,6 +1276,10 @@
     "Lat pulldown: 240 lb → 250 lb",
     "Barbell row: 100 lb → 105 lb",
     "Face pull: 105 lb → 110 lb",
+    "WOD done"
+   ],
+   "2026-12-18": [
+    "Face pull challenge: 5 rounds",
     "WOD done"
    ]
   },
