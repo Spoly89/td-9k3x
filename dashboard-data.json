@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18",
+ "asOf": "2026-12-19",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,16 +7,16 @@
   "n": 7
  },
  "quote": {
-  "text": "Now, here, you see, it takes all the running you can do, to keep in the same place.",
-  "who": "Lewis Carroll",
-  "src": "Through the Looking-Glass, chapter 2 (1871)"
+  "text": "While we are postponing, life speeds by.",
+  "who": "Seneca",
+  "src": "Moral Letters to Lucilius, Letter 1, \"On Saving Time\" (trans. Richard M. Gummere, 1917)"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-18",
-  "asOfIsToday": true,
-  "daysBehind": 0,
+  "asOfIsToday": false,
+  "daysBehind": 1,
   "readinessIndex": 46,
   "state": "Steady",
   "status": "ok",
@@ -590,7 +590,7 @@
     "ex": [
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
+      "s": "25 × 18/18 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on both → 30"
@@ -605,14 +605,14 @@
      },
      {
       "n": "Cable curl",
-      "s": "2 × 8–12",
+      "s": "55 × 9/– ✓",
       "load": "55 lb",
       "reps": "8–12",
       "trig": "12 on both → 60"
      },
      {
       "n": "Triceps pushdown",
-      "s": "1 × 12–15",
+      "s": "145 × – ✓",
       "load": "145 lb",
       "reps": "12–15",
       "trig": "15 → 155"
@@ -730,7 +730,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "The phone last synced Thu 17 Dec at 07:50; the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "No health export for last night yet, so the read is a day old; the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
