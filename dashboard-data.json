@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19",
+ "asOf": "2026-12-20",
  "week": {
   "label": "Winter week 7",
   "start": "2026-12-14",
@@ -7,16 +7,16 @@
   "n": 7
  },
  "quote": {
-  "text": "While we are postponing, life speeds by.",
-  "who": "Seneca",
-  "src": "Moral Letters to Lucilius, Letter 1, \"On Saving Time\" (trans. Richard M. Gummere, 1917)"
+  "text": "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, the habit of running by running.",
+  "who": "Epictetus",
+  "src": "Discourses, Book II, Ch. 18 (trans. George Long, 1890)"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-18",
   "asOfIsToday": false,
-  "daysBehind": 1,
+  "daysBehind": 2,
   "readinessIndex": 46,
   "state": "Steady",
   "status": "ok",
@@ -730,7 +730,7 @@
   "2026-12-19",
   "2026-12-20"
  ],
- "sys": "No health export for last night yet, so the read is a day old; the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "No health export since Fri 18 Dec, so the read is two days old; the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 7 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
