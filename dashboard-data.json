@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-20",
+ "asOf": "2026-12-21",
  "week": {
   "label": "Winter week 8",
   "start": "2026-12-21",
@@ -7,16 +7,16 @@
   "n": 8
  },
  "quote": {
-  "text": "Every habit and faculty is maintained and increased by the corresponding actions: the habit of walking by walking, the habit of running by running.",
-  "who": "Epictetus",
-  "src": "Discourses, Book II, Ch. 18 (trans. George Long, 1890)"
+  "text": "For every type of animal there is a most convenient size, and a large change in size inevitably carries with it a change of form.",
+  "who": "J. B. S. Haldane",
+  "src": "\"On Being the Right Size\", Harper's Magazine, March 1926"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-18",
   "asOfIsToday": false,
-  "daysBehind": 2,
+  "daysBehind": 3,
   "readinessIndex": 46,
   "state": "Steady",
   "status": "ok",
@@ -242,7 +242,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "one_leg_then_both"
    },
    "mob": [
     {
@@ -500,7 +501,7 @@
   "2026-12-26",
   "2026-12-27"
  ],
- "sys": "No health export since Fri 18 Dec, so the read is two days old; the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "recap-send reports a stale outbox (2026-10-11) and sent nothing last night; no health export since Fri 18 Dec, so the read is three days old, the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 8 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
