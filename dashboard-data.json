@@ -159,7 +159,7 @@
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "Gymnastics, EMOM 12 (no score): min 1 4-7 strict HSPU, min 2 4-7 strict toes to bar, min 3 8/8 Pallof rotations. Metcon, for time. [TRAIN] 8 rounds: 36 double unders, 12 wall balls 20/14, 6 single-arm devil's press 50/35. [FITNESS] 8 rounds: 50 single unders, 12 wall balls 16/12, 6 single-arm devil's press 35/20."
     },
     {
      "key": "runclub",
@@ -260,7 +260,7 @@
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "Gymnastics, EMOM 10 (no score): option A 3-5 banded strict pull-ups, option B 3-5 kipping pull-ups, option C 1-5 bar or ring muscle-ups. Joy To The World (4 rounds for calories). [TRAIN] 4 sets, 2:00 work / 2:00 rest: 15/12 cal row, then max cal Echo Bike in the remaining time. [FITNESS] Same with a 12/9 cal row. Log the Echo Bike cals for each set."
     }
    ],
    "hyp": {
@@ -368,7 +368,7 @@
      "key": "cf",
      "name": "06:00 · WOD",
      "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
+     "wod": "12 Days of Fitness (for time, about 40 minutes): 1 burpee bar muscle-up or burpee pull-up, 2 thrusters, 3 power cleans, 4 alternating front-rack reverse lunges, 5 deadlifts, 6 lateral burpees over the bar, 7 shoulder to overhead, 8 pull-ups, 9 toes to bar, 10 front squats, 11 hand-release push-ups, 12 power snatches. RX 115/85, scaled 95/65, RX+ 135/95."
     }
    ],
    "hyp": {
@@ -459,243 +459,18 @@
   },
   "2026-12-24": {
    "lab": "Thu 24 Dec",
-   "anchors": [
-    {
-     "key": "cf",
-     "name": "06:00 · WOD",
-     "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
-    },
-    {
-     "key": "hyrox",
-     "name": "Evening · Hyrox",
-     "sub": "Push as much as you want to."
-    }
-   ],
-   "hyp": {
-    "title": "WW8 Upper pull + triceps",
-    "ex": [
-     {
-      "n": "Lat pulldown",
-      "s": "2 × 8–12",
-      "load": "250 lb",
-      "reps": "8–12",
-      "trig": "12 on both → 260"
-     },
-     {
-      "n": "Barbell row",
-      "s": "3 × 8–12",
-      "load": "110 lb",
-      "reps": "8–12",
-      "trig": "12 on all sets → 115"
-     },
-     {
-      "n": "Face pull",
-      "s": "0 × 15–20",
-      "load": "110 lb",
-      "reps": "15–20",
-      "trig": "20 on all sets → 115",
-      "chal": true
-     },
-     {
-      "n": "Barbell curl",
-      "s": "3 × 8–12",
-      "load": "65 lb",
-      "reps": "8–12",
-      "trig": "12 on all three → 70"
-     },
-     {
-      "n": "Overhead triceps extension",
-      "s": "1 × 8–12",
-      "load": "85 lb",
-      "reps": "8–12",
-      "trig": "12 → 90"
-     }
-    ]
-   },
-   "challenge": {
-    "exercise": "Face pull",
-    "muscle": "Rear Delts",
-    "replaces": "all",
-    "options": [
-     {
-      "key": "three_sets_130",
-      "role": "heaviest",
-      "title": "Three sets at 130, rope to the forehead",
-      "sub": "130 lb · three sets to failure, ninety seconds between · the score is the total reps",
-      "load": "130 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 3,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "rope_twenty_ones",
-      "role": "middle",
-      "title": "Rope twenty-ones at 85",
-      "sub": "85 lb · seven to the chin, seven from chin to face, seven full, three rounds with sixty seconds between · the score is the total reps",
-      "load": "85 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 3,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "ten_second_finish",
-      "role": "high_rep",
-      "title": "Every set ends in a ten-second squeeze",
-      "sub": "70 lb · three sets to failure, each one finished with a ten-second hold at the face, sixty seconds between · the score is the total reps",
-      "load": "70 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 3,
-      "last": "",
-      "beat": ""
-     }
-    ]
-   },
-   "mob": [
-    {
-     "key": "mobcore",
-     "name": "Deadbugs + bodyweight glute bridges",
-     "when": "at the end of the upper-body gym visit; never on a leg day",
-     "min": 5
-    },
-    {
-     "key": "mob9090",
-     "name": "90/90 hip lift with full exhale",
-     "when": "evening wind-down, not within 90 min of a large meal",
-     "min": 4
-    }
-   ]
+   "anchors": [],
+   "mob": []
   },
   "2026-12-25": {
    "lab": "Fri 25 Dec",
-   "anchors": [
-    {
-     "key": "cf",
-     "name": "06:00 · WOD",
-     "sub": "Class as posted. Your call on scaling.",
-     "wod": ""
-    }
-   ],
-   "hyp": {
-    "title": "WW8 Arms + delts",
-    "ex": [
-     {
-      "n": "Lateral raise (dumbbell)",
-      "s": "2 × 15–20",
-      "load": "25 lb",
-      "reps": "15–20",
-      "trig": "20 on both → 30"
-     },
-     {
-      "n": "Face pull",
-      "s": "2 × 15–20",
-      "load": "110 lb",
-      "reps": "15–20",
-      "trig": "20 on both → 115"
-     },
-     {
-      "n": "Cable curl",
-      "s": "1 × 8–12",
-      "load": "55 lb",
-      "reps": "8–12",
-      "trig": "12 → 60",
-      "chal": true
-     },
-     {
-      "n": "Triceps pushdown",
-      "s": "1 × 12–15",
-      "load": "145 lb",
-      "reps": "12–15",
-      "trig": "15 → 155"
-     }
-    ]
-   },
-   "challenge": {
-    "exercise": "Cable curl",
-    "muscle": "Biceps",
-    "replaces": "last_set",
-    "options": [
-     {
-      "key": "slow_negatives_70",
-      "role": "heaviest",
-      "title": "Four-second negatives at 70",
-      "sub": "70 lb · curl it as strictly as you can, lower for four seconds, to failure · the score is the reps",
-      "load": "70 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 1,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "pin_down_twice",
-      "role": "middle",
-      "title": "Move the pin twice from 55",
-      "sub": "55 → 45 → 35 lb · to failure at each, no rest between · the score is the total reps",
-      "load": "55 → 35 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 1,
-      "last": "",
-      "beat": ""
-     },
-     {
-      "key": "one_and_a_half_35",
-      "role": "high_rep",
-      "title": "One-and-a-half curls at 35",
-      "sub": "35 lb · full curl, lower halfway, back to the top, all the way down is one rep, to failure · the score is the reps",
-      "load": "35 lb",
-      "unit": "reps",
-      "better": "higher",
-      "sets_counted": 1,
-      "last": "",
-      "beat": ""
-     }
-    ]
-   },
-   "mob": [
-    {
-     "key": "mobcore",
-     "name": "Deadbugs + bodyweight glute bridges",
-     "when": "at the end of the upper-body gym visit; never on a leg day",
-     "min": 5
-    },
-    {
-     "key": "mob9090",
-     "name": "90/90 hip lift with full exhale",
-     "when": "evening wind-down, not within 90 min of a large meal",
-     "min": 4
-    }
-   ]
+   "anchors": [],
+   "mob": []
   },
   "2026-12-26": {
    "lab": "Sat 26 Dec",
-   "anchors": [
-    {
-     "key": "hyrox",
-     "name": "Evening · Hyrox",
-     "sub": "Push as much as you want to."
-    }
-   ],
-   "mob": [
-    {
-     "key": "mobhip",
-     "name": "Hip flexors: half-kneeling with posterior tilt + couch stretch",
-     "when": "in the evening, at home; never in the 60 min before a strength session",
-     "min": 7
-    },
-    {
-     "key": "mob9090",
-     "name": "90/90 hip lift with full exhale",
-     "when": "evening wind-down, not within 90 min of a large meal",
-     "min": 4
-    }
-   ]
+   "anchors": [],
+   "mob": []
   },
   "2026-12-27": {
    "lab": "Sun 27 Dec",
