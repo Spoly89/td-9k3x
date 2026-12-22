@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-21",
+ "asOf": "2026-12-22",
  "week": {
   "label": "Winter week 8",
   "start": "2026-12-21",
@@ -7,16 +7,16 @@
   "n": 8
  },
  "quote": {
-  "text": "For every type of animal there is a most convenient size, and a large change in size inevitably carries with it a change of form.",
-  "who": "J. B. S. Haldane",
-  "src": "\"On Being the Right Size\", Harper's Magazine, March 1926"
+  "text": "To travel hopefully is a better thing than to arrive, and the true success is to labour.",
+  "who": "Robert Louis Stevenson",
+  "src": "\"El Dorado\", in Virginibus Puerisque (1881)"
  },
  "readiness": {
   "valid": true,
   "reason": null,
   "asOf": "2026-12-18",
   "asOfIsToday": false,
-  "daysBehind": 3,
+  "daysBehind": 4,
   "readinessIndex": 46,
   "state": "Steady",
   "status": "ok",
@@ -172,14 +172,14 @@
     "ex": [
      {
       "n": "Belt squat",
-      "s": "3 × 6–10",
+      "s": "3 × 6/6/6 ✓",
       "load": "140 lb",
       "reps": "6–10",
       "trig": "10 on all sets → 150"
      },
      {
       "n": "Leg extension",
-      "s": "3 × 10–15",
+      "s": "3 × 13/13/13 ✓",
       "load": "115 lb",
       "reps": "10–15",
       "trig": "15 on all sets → 120",
@@ -187,7 +187,7 @@
      },
      {
       "n": "Seated leg curl",
-      "s": "4 × 8–12",
+      "s": "4 × 12/12/12/12 ✓",
       "load": "90 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 95"
@@ -339,7 +339,8 @@
       "last": "",
       "beat": ""
      }
-    ]
+    ],
+    "suggested": "pushdown_into_french"
    },
    "mob": [
     {
@@ -501,7 +502,7 @@
   "2026-12-26",
   "2026-12-27"
  ],
- "sys": "recap-send reports a stale outbox (2026-10-11) and sent nothing last night; no health export since Fri 18 Dec, so the read is three days old, the phone last synced Fri 18 Dec at 07:17, and the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "No health export since Fri 18 Dec, so the read is four days old; the phone last synced Mon 21 Dec at 11:22; the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 8 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -953,6 +954,13 @@
   ],
   "triggers": [
    {
+    "exercise": "Seated leg curl",
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec",
+    "from": "85 lb",
+    "to": "90 lb"
+   },
+   {
     "exercise": "Lat pulldown",
     "date": "2026-12-17",
     "label": "Thu 17 Dec",
@@ -1028,23 +1036,17 @@
     "label": "Tue 1 Dec",
     "from": "70 lb",
     "to": "75 lb"
-   },
-   {
-    "exercise": "Belt squat",
-    "date": "2026-11-30",
-    "label": "Mon 30 Nov",
-    "from": "130 lb",
-    "to": "140 lb"
    }
   ],
   "byDay": {
    "2026-12-21": [
     "Bank: 540 kJ · 62 min",
     "Leg extension challenge: 10 reps",
+    "Seated leg curl: 85 lb → 90 lb",
     "WOD done"
    ]
   },
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
  },
  "progress": {
   "evaluable": false,
