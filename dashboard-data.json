@@ -602,9 +602,9 @@
    "label": "Sun 13 Dec"
   },
   "season": {
-   "kj": 5702,
-   "rides": 15,
-   "minutes": 665
+   "kj": 6241,
+   "rides": 16,
+   "minutes": 727
   },
   "ladder": [
    {
@@ -659,6 +659,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i226072688",
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec",
+    "kj": 540,
+    "min": 62,
+    "avg_w": 145,
+    "extras": []
+   },
    {
     "id": "i223736953",
     "date": "2026-12-16",
@@ -816,7 +825,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-12-16"
+  "as_of": "2026-12-21"
  },
  "wins": {
   "season": {
@@ -825,14 +834,23 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 5702,
-   "ride_min": 665,
+   "kj": 6241,
+   "ride_min": 727,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 27
+   "wods": 28
   },
   "records": [
+   {
+    "exercise": "Leg extension",
+    "challenge": "One leg, the other, then both",
+    "load": "60 lb",
+    "best": "10",
+    "unit": "reps",
+    "date": "2026-12-21",
+    "label": "Mon 21 Dec"
+   },
    {
     "exercise": "Face pull",
     "challenge": "Fifteens for five minutes",
@@ -931,15 +949,6 @@
     "unit": "sets",
     "date": "2026-12-01",
     "label": "Tue 1 Dec"
-   },
-   {
-    "exercise": "Leg extension",
-    "challenge": "Hold, then go",
-    "load": "100 lb",
-    "best": "9",
-    "unit": "reps",
-    "date": "2026-11-30",
-    "label": "Mon 30 Nov"
    }
   ],
   "triggers": [
@@ -1028,8 +1037,14 @@
     "to": "140 lb"
    }
   ],
-  "byDay": {},
-  "as_of": "2026-12-20"
+  "byDay": {
+   "2026-12-21": [
+    "Bank: 540 kJ · 62 min",
+    "Leg extension challenge: 10 reps",
+    "WOD done"
+   ]
+  },
+  "as_of": "2026-12-21"
  },
  "progress": {
   "evaluable": false,
