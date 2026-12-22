@@ -840,7 +840,7 @@
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 28
+   "wods": 29
   },
   "records": [
    {
@@ -1043,6 +1043,9 @@
     "Bank: 540 kJ · 62 min",
     "Leg extension challenge: 10 reps",
     "Seated leg curl: 85 lb → 90 lb",
+    "WOD done"
+   ],
+   "2026-12-22": [
     "WOD done"
    ]
   },
