@@ -603,9 +603,9 @@
    "label": "Sun 13 Dec"
   },
   "season": {
-   "kj": 6241,
-   "rides": 16,
-   "minutes": 727
+   "kj": 6821,
+   "rides": 17,
+   "minutes": 787
   },
   "ladder": [
    {
@@ -660,6 +660,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i226628396",
+    "date": "2026-12-22",
+    "label": "Tue 22 Dec",
+    "kj": 579,
+    "min": 60,
+    "avg_w": 161,
+    "extras": []
+   },
    {
     "id": "i226072688",
     "date": "2026-12-21",
@@ -797,16 +806,6 @@
     "avg_w": 124,
     "extras": [],
     "note": "from the ride total, no power file"
-   },
-   {
-    "id": "i207615172",
-    "date": "2026-11-03",
-    "label": "Tue 3 Nov",
-    "kj": 61,
-    "min": 8,
-    "avg_w": 132,
-    "extras": [],
-    "note": "from the ride total, no power file"
    }
   ],
   "extras": {
@@ -826,7 +825,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-12-21"
+  "as_of": "2026-12-22"
  },
  "wins": {
   "season": {
@@ -835,8 +834,8 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 6241,
-   "ride_min": 727,
+   "kj": 6821,
+   "ride_min": 787,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
@@ -1046,6 +1045,7 @@
     "WOD done"
    ],
    "2026-12-22": [
+    "Bank: 579 kJ · 60 min",
     "WOD done"
    ]
   },
