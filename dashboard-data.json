@@ -844,6 +844,24 @@
   },
   "records": [
    {
+    "exercise": "Belt squat",
+    "challenge": "Ninety pounds for two minutes",
+    "load": "90 lb",
+    "best": "21",
+    "unit": "reps",
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec"
+   },
+   {
+    "exercise": "French press",
+    "challenge": "Pushdowns first, then the French press",
+    "load": "65 lb",
+    "best": "11",
+    "unit": "reps",
+    "date": "2026-12-22",
+    "label": "Tue 22 Dec"
+   },
+   {
     "exercise": "Leg extension",
     "challenge": "One leg, the other, then both",
     "load": "60 lb",
@@ -932,24 +950,6 @@
     "unit": "reps",
     "date": "2026-12-07",
     "label": "Mon 7 Dec"
-   },
-   {
-    "exercise": "Belt squat",
-    "challenge": "Doubles at 155 on the minute",
-    "load": "155 lb",
-    "best": "4",
-    "unit": "minutes",
-    "date": "2026-12-04",
-    "label": "Fri 4 Dec"
-   },
-   {
-    "exercise": "Incline DB press",
-    "challenge": "Fifty pressed",
-    "load": "40 lb",
-    "best": "3",
-    "unit": "sets",
-    "date": "2026-12-01",
-    "label": "Tue 1 Dec"
    }
   ],
   "triggers": [
@@ -1047,10 +1047,14 @@
    ],
    "2026-12-22": [
     "Bank: 579 kJ · 60 min",
+    "French press challenge: 11 reps",
     "WOD done"
+   ],
+   "2026-12-23": [
+    "Belt squat challenge: 21 reps"
    ]
   },
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-23"
  },
  "progress": {
   "evaluable": false,
