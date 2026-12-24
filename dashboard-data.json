@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23",
+ "asOf": "2026-12-24",
  "week": {
   "label": "Winter week 8",
   "start": "2026-12-21",
@@ -7,24 +7,20 @@
   "n": 8
  },
  "quote": {
-  "text": "A wise man, therefore, proportions his belief to the evidence.",
-  "who": "David Hume",
-  "src": "An Enquiry Concerning Human Understanding (1748), Section X, \"Of Miracles\""
+  "text": "Not everything that is faced can be changed; but nothing can be changed until it is faced.",
+  "who": "James Baldwin",
+  "src": "\"As Much Truth As One Can Bear\", The New York Times Book Review, 14 January 1962"
  },
  "readiness": {
   "valid": true,
   "reason": null,
-  "asOf": "2026-12-18",
-  "asOfIsToday": false,
-  "daysBehind": 5,
-  "readinessIndex": 46,
+  "asOf": "2026-12-24",
+  "asOfIsToday": true,
+  "daysBehind": 0,
+  "readinessIndex": 49,
   "state": "Steady",
   "status": "ok",
   "series": [
-   {
-    "date": "2026-11-14",
-    "idx": 54
-   },
    {
     "date": "2026-11-16",
     "idx": 50
@@ -104,46 +100,50 @@
    {
     "date": "2026-12-18",
     "idx": 46
+   },
+   {
+    "date": "2026-12-24",
+    "idx": 49
    }
   ],
   "drivers": {
    "hr": {
-    "last": 67.9,
-    "smooth3": 69.0,
-    "baseline": 67.1,
-    "z": -0.5,
+    "last": 65.7,
+    "smooth3": 67.6,
+    "baseline": 67.2,
+    "z": -0.1,
     "min_last": 58.0,
     "method": "night",
     "baseline_nights": 58,
     "baseline_needs": 10,
     "method_gap": {
      "verdict": "comparable",
-     "nights": 49,
+     "nights": 50,
      "mean_bpm": 0.21,
      "decides_at": 10,
      "limit_bpm": 1.0
     }
    },
    "rr": {
-    "last": 13.8,
-    "smooth3": 13.8,
+    "last": 13.3,
+    "smooth3": 13.7,
     "baseline": 13.6,
-    "z": -0.4
+    "z": -0.3
    },
    "sleep": {
     "last_h": 7.4,
     "avg7": 7.6,
     "baseline": 7.4,
     "z": 0.2,
-    "debt7_vs_need": 3.2,
+    "debt7_vs_need": 3.4,
     "need_h": 8.0
    }
   },
   "illness": {
-   "flag": true,
+   "flag": false,
    "rr_elevated": false,
-   "temp_elevated": true,
-   "last_temp": 36.8
+   "temp_elevated": false,
+   "last_temp": 36.2
   },
   "weights": {
    "hr": 0.4,
@@ -283,7 +283,7 @@
      },
      {
       "n": "Lateral raise (dumbbell)",
-      "s": "3 × 15–20",
+      "s": "3 × 18/15/15 ✓",
       "load": "25 lb",
       "reps": "15–20",
       "trig": "20 on all sets → 30"
@@ -378,7 +378,7 @@
     "ex": [
      {
       "n": "Belt squat",
-      "s": "2 × 8–12",
+      "s": "2 × 8/8 ✓",
       "load": "140 lb",
       "reps": "8–12",
       "trig": "12 on all sets → 150",
@@ -386,21 +386,21 @@
      },
      {
       "n": "Glute raise on the hyper",
-      "s": "2 × 10–15",
-      "load": "bodyweight + 10 lb",
+      "s": "2 × 15/15 ✓",
+      "load": "bodyweight",
       "reps": "10–15",
       "trig": "15 on both → 25 lb plate"
      },
      {
       "n": "Seated leg curl",
-      "s": "2 × 10–15",
+      "s": "2 × 15/15 ✓",
       "load": "90 lb",
       "reps": "10–15",
       "trig": "15 on both → 95"
      },
      {
       "n": "Leg extension",
-      "s": "3 × 12–15",
+      "s": "3 × 12/12/12 ✓",
       "load": "120 lb",
       "reps": "12–15",
       "trig": "15 on all three → 125"
@@ -503,7 +503,7 @@
   "2026-12-26",
   "2026-12-27"
  ],
- "sys": "No health export since Fri 18 Dec, so the read is five days old; the phone last synced Tue 22 Dec at 09:03; the evening-recap heartbeat was last written 11 Oct.",
+ "sys": "The phone last synced Wed 23 Dec at 12:07; the evening-recap heartbeat was last written 11 Oct.",
  "foot": "Winter week 8 · anchors, lifts, challenges, the Bank",
  "recap": {
   "asOf": "2026-10-11",
@@ -953,6 +953,13 @@
   ],
   "triggers": [
    {
+    "exercise": "Leg extension",
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec",
+    "from": "115 lb",
+    "to": "120 lb"
+   },
+   {
     "exercise": "Seated leg curl",
     "date": "2026-12-21",
     "label": "Mon 21 Dec",
@@ -1028,13 +1035,6 @@
     "label": "Tue 8 Dec",
     "from": "75 lb",
     "to": "80 lb"
-   },
-   {
-    "exercise": "French press",
-    "date": "2026-12-01",
-    "label": "Tue 1 Dec",
-    "from": "70 lb",
-    "to": "75 lb"
    }
   ],
   "byDay": {
@@ -1052,10 +1052,11 @@
    "2026-12-23": [
     "Bank: 392 kJ · 45 min",
     "Belt squat challenge: 21 reps",
+    "Leg extension: 115 lb → 120 lb",
     "WOD done"
    ]
   },
-  "as_of": "2026-12-23"
+  "as_of": "2026-12-24"
  },
  "progress": {
   "evaluable": false,
