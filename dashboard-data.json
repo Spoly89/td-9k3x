@@ -604,9 +604,9 @@
    "label": "Sun 13 Dec"
   },
   "season": {
-   "kj": 6821,
-   "rides": 17,
-   "minutes": 787
+   "kj": 7213,
+   "rides": 18,
+   "minutes": 832
   },
   "ladder": [
    {
@@ -661,6 +661,15 @@
    }
   ],
   "rides": [
+   {
+    "id": "i227009788",
+    "date": "2026-12-23",
+    "label": "Wed 23 Dec",
+    "kj": 392,
+    "min": 45,
+    "avg_w": 146,
+    "extras": []
+   },
    {
     "id": "i226628396",
     "date": "2026-12-22",
@@ -797,16 +806,6 @@
     "avg_w": 120,
     "extras": [],
     "note": "from the ride total, no power file"
-   },
-   {
-    "id": "i207615194",
-    "date": "2026-11-03",
-    "label": "Tue 3 Nov",
-    "kj": 194,
-    "min": 26,
-    "avg_w": 124,
-    "extras": [],
-    "note": "from the ride total, no power file"
    }
   ],
   "extras": {
@@ -826,7 +825,7 @@
     "dates": []
    }
   },
-  "as_of": "2026-12-22"
+  "as_of": "2026-12-23"
  },
  "wins": {
   "season": {
@@ -835,12 +834,12 @@
    "end": "2027-03-31"
   },
   "counters": {
-   "kj": 6821,
-   "ride_min": 787,
+   "kj": 7213,
+   "ride_min": 832,
    "run_km": 0.0,
    "run_min": 0,
    "hyrox": 2,
-   "wods": 29
+   "wods": 30
   },
   "records": [
    {
@@ -1051,7 +1050,9 @@
     "WOD done"
    ],
    "2026-12-23": [
-    "Belt squat challenge: 21 reps"
+    "Bank: 392 kJ · 45 min",
+    "Belt squat challenge: 21 reps",
+    "WOD done"
    ]
   },
   "as_of": "2026-12-23"
